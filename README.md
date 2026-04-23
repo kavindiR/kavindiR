@@ -26,7 +26,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=66FF00&center=true&vCenter=true&width=600&lines=Software+Engineering+Undergraduate;Full-Stack+Developer;UI%2FUX+Designer;AI+Learner+%7C+Generative+AI+Explorer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=66FF00&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Full-Stack+Developer;UI%2FUX+Designer;AI+Learner+%7C+Generative+AI+Explorer" alt="Typing SVG" />
 </p>
 
 ---
